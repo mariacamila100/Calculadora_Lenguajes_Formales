@@ -47,7 +47,7 @@ body {
 
 .info-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(128, 0, 128, 0.5);
+  box-shadow: 0 12px 30px rgba(172, 122, 230, 0.5);
 }
 
 /* Imagen circular */

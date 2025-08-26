@@ -7,9 +7,8 @@ function mostrarSeccion(id, event) {
   event.target.classList.add("active");
 }
 
-// =============================
 // Operaciones con Conjuntos
-// =============================
+
 async function calcularConjunto() {
   let conjuntoA = document.getElementById("conjuntoA").value;
   let conjuntoB = document.getElementById("conjuntoB").value;
@@ -24,10 +23,7 @@ async function calcularConjunto() {
   let data = await response.json();
   document.getElementById("resultado").innerText = data.resultado;
 }
-
-// =============================
 // Operaciones con Cadenas
-// =============================
 async function calcularCadenas() {
   let cadenaA = document.getElementById("cadenaA").value;
   let cadenaB = document.getElementById("cadenaB").value;
@@ -71,9 +67,7 @@ function limpiarCampos() {
   inputB.placeholder = "Cadena B o número";
 }
 
-// =============================
 // Operaciones con Lenguajes
-// =============================
 async function calcularLenguajes() {
   let lenguajeA = document.getElementById("lenguajeA").value.split(",").map(s => s.trim()).filter(Boolean);
   let lenguajeB = document.getElementById("lenguajeB").value.split(",").map(s => s.trim()).filter(Boolean);
@@ -123,7 +117,6 @@ function ajustarLenguajes() {
     inN.value = "";
   }
 }
-
 // Llama al cargar y en cada cambio
 document.addEventListener("DOMContentLoaded", () => {
   const sel = document.getElementById("operacionLenguajes");
